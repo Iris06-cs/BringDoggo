@@ -37,7 +37,6 @@ const AddReviewPage = () => {
   const [reviewId, setReviewId] = useState();
   const [isUpdate, setIsUpdate] = useState(false);
   const [isDisable, setIsDisable] = useState(true);
-  const [hasFetchedReviews, setHasFetchedReviews] = useState(false);
   const [isExistingReview, setIsExistingReview] = useState(false);
   useEffect(() => {
     dispatch(getAllReviews());

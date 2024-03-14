@@ -1,8 +1,6 @@
 import React, { useState, useEffect } from "react";
 import { useDispatch } from "react-redux";
 import { Route, Switch } from "react-router-dom";
-// import { library } from "@fortawesome/fontawesome-svg-core";
-// import { fas } from "@fortawesome/free-solid-svg-icons";
 
 import { authenticate } from "./store/session";
 import Navigation from "./components/Navigation";
@@ -26,7 +24,6 @@ function App() {
     dispatch(getAllRestaurantImages());
   }, [dispatch]);
 
-  // library.add(fas);
   return (
     <>
       <Navigation isLoaded={isLoaded} />
